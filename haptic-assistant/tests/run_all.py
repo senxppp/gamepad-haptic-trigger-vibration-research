@@ -15,7 +15,8 @@ _HERE = Path(__file__).resolve().parent
 
 
 def main() -> int:
-    suites = ["test_algorithm.py", "test_ringbuffer.py"]
+    suites = ["test_algorithm.py", "test_ringbuffer.py",
+              "test_pcen.py", "test_force_renderer.py", "test_rattle.py"]
     rc = 0
     for s in suites:
         p = _HERE / s
